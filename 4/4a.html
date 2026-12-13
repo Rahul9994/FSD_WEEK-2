@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lost in Lisbon | Travel Blog</title>
+  <style>
+    body   { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; color: #222; }
+    header, footer { background: #124559; color: #fff; padding: 1rem 2rem; }
+    nav a  { color: #fff; margin-right: 1rem; }
+    .layout { display: flex; gap: 2rem; padding: 2rem; flex-wrap: wrap; }
+    article { flex: 3; min-width: 300px; }
+    aside   { flex: 1; min-width: 200px; background: #eef3f5; padding: 1rem; border-radius: 6px; }
+    img, video { max-width: 100%; border-radius: 6px; }
+    footer a { color: #9ad1d4; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Wanderly Travel Blog</h1>
+    <nav aria-label="Main navigation">
+      <a href="#story" title="Read the story">Story</a>
+      <a href="#video" title="Watch the video">Video</a>
+      <a href="#related" title="See related posts">Related</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <article id="story">
+      <h2>Lost in Lisbon: 3 Days in Portugal's Capital</h2>
+      <p>Lisbon is a city of steep hills, yellow trams, and sunsets that make
+         you forget your tired legs. Start with a pastel de nata, wander
+         through Alfama, and let yourself get a little lost.</p>
+
+      <img src="https://picsum.photos/800/400"
+           alt="Colorful street in Lisbon with a yellow tram"
+           title="A morning in Alfama">
+
+      <h3 id="video">Watch: A Day in the City</h3>
+      <video controls width="640" title="Lisbon travel video">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </article>
+
+    <aside id="related" aria-label="Related posts">
+      <h2>Related Posts</h2>
+      <ul>
+        <li><a href="#">Best Cafés in Porto</a></li>
+        <li><a href="#">A Weekend in Sintra</a></li>
+        <li><a href="#">Budget Tips for Europe</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2025 Wanderly. Contact:
+      <a href="mailto:hello@wanderly.com">hello@wanderly.com</a></p>
+    <p><a href="https://www.visitportugal.com" target="_blank"
+          rel="noopener noreferrer" title="Opens in a new tab">Visit Portugal ↗</a></p>
+  </footer>
+
+</body>
+</html>
